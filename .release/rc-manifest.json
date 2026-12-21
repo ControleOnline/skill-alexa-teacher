@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "rc": 1,
+  "branch": "1.0.0-rc.1",
+  "baseMaster": "35235e2c2c11b9ce29a78c334bf504d5fe35df9c",
+  "tasks": [1],
+  "integration": [
+    { "task": 1, "branch": "task-1", "taskSha": "63a69a0d1d28f05759b2d54240d6c8dd9cb7ecf8", "mergeSha": "ea600f8a17163e9d735e81d14463c96f43d0e3d7" }
+  ],
+  "repositories": {
+    "ControleOnline/skill-alexa-teacher": "ea600f8a17163e9d735e81d14463c96f43d0e3d7"
+  },
+  "frozen": true
+}
